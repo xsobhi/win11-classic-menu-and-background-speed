@@ -1,4 +1,4 @@
-# win11-fixes
+# Windows 11: classic right-click menu and full-speed background apps
 
 Two fixes for Windows 11:
 
